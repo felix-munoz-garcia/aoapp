@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo">
+
+    <ImageView
+        android:id="@+id/logo2"
+        android:layout_width="187dp"
+        android:layout_height="112dp"
+        android:layout_marginStart="112dp"
+        android:layout_marginTop="44dp"
+        android:layout_marginEnd="112dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/volver2"
+        app:srcCompat="@drawable/logo2" />
+
+    <Button
+        android:id="@+id/volver2"
+        android:layout_width="119dp"
+        android:layout_height="44dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="200dp"
+        android:background="#0092FE"
+        android:text="Voltar"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/usu"
+        android:layout_width="80dp"
+        android:layout_height="38dp"
+        android:layout_marginTop="84dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.808"
+        app:layout_constraintStart_toEndOf="@+id/volver2"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/usuario" />
+
+    <ImageView
+        android:id="@+id/logolinkia"
+        android:layout_width="225dp"
+        android:layout_height="176dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/info3"
+        app:srcCompat="@drawable/linkia_logo"
+        tools:ignore="MissingConstraints" />
+
+    <TextView
+        android:id="@+id/inform"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="182dp"
+        android:layout_marginTop="34dp"
+        android:layout_marginEnd="171dp"
+        android:text="Información"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/logo2" />
+
+    <TextView
+        android:id="@+id/infonombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="182dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="171dp"
+        android:text="Félix Muñoz García"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.585"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/inform" />
+
+    <ImageButton
+        android:id="@+id/btn_linkedin"
+        android:layout_width="44dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="32dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="LinkedIn"
+        android:onClick="openLinkedIn"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="@+id/infonombre"
+        app:layout_constraintHorizontal_bias="0.488"
+        app:layout_constraintStart_toStartOf="@+id/infonombre"
+        app:layout_constraintTop_toBottomOf="@+id/infonombre"
+        app:srcCompat="@drawable/linkedin" />
+
+    <TextView
+        android:id="@+id/info3"
+        android:layout_width="248dp"
+        android:layout_height="41dp"
+        android:layout_marginStart="182dp"
+        android:layout_marginTop="168dp"
+        android:layout_marginEnd="171dp"
+        android:text="Proxecto de Desenvolvemento de Aplicacións Multiplataforma"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="15sp"
+        android:textStyle="normal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.531"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/inform" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

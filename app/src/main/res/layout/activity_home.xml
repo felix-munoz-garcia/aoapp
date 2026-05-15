@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo"
+    tools:context=".presentation.view.HomeActivity">
+
+    <ImageView
+        android:id="@+id/logo1"
+        android:layout_width="188dp"
+        android:layout_height="116dp"
+        android:layout_marginStart="94dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="94dp"
+        app:layout_constraintBottom_toTopOf="@+id/boton_xogar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/logo" />
+
+    <Button
+        android:id="@+id/boton_xogar"
+        android:layout_width="211dp"
+        android:layout_height="75dp"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="100dp"
+        android:background="#3B99F9"
+        android:text="xogar"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/logo1" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Dificultade"
+        android:textColor="#1C1B1B"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/boton_xogar" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView">
+
+        <RadioButton
+            android:id="@+id/doado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Doado"
+            android:textColor="@android:color/black"/>
+
+        <RadioButton
+            android:id="@+id/medio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Medio"
+            android:textColor="@android:color/black"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/dificil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Difícil"
+            android:textColor="@android:color/black"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/historial"
+        android:layout_width="211dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="#DCE1E5"
+        android:text="historial"
+        android:textColor="#3B99F9"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/radioGroup" />
+
+    <Button
+        android:id="@+id/info"
+        android:layout_width="214dp"
+        android:layout_height="37dp"
+        android:layout_marginTop="31dp"
+        android:layout_marginBottom="32dp"
+        android:background="#DCE1E5"
+        android:text="Información"
+        android:textColor="#1E1F20"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/historial" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

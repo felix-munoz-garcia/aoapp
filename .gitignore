@@ -1,0 +1,38 @@
+# --- Artefactos de compilación (Generados automáticamente) ---
+build/
+app/build/
+*.apk
+*.aab
+*.dex
+*.class
+bin/
+dist/
+out/
+# --- Configuración del IDE (Android Studio / IntelliJ / VS Code) ---
+.idea/
+.gradle/
+*.iml
+*.ipr
+*.iws
+.project
+.settings/
+.classpath
+.vscode/
+# --- Archivos locales y secretos (NO COMPARTIR) ---
+local.properties
+.DS_Store
+Thumbs.db
+*.jks
+*.keystore
+*.p12
+*.pem
+*.properties_old
+# --- Caché y otros archivos temporales ---
+captures/
+*.log
+.externalNativeBuild/
+.cxx/
+.navigation/
+*.swp
+*~
+.lh/
